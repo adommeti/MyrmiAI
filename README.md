@@ -1,9 +1,9 @@
-# Weekly digest
+# MyrmiAI
 
-An agent that watches your YouTube subscriptions, sorts them into categories,
-and every Monday sends you one briefing of what they published — synthesised by
-category, not listed channel by channel. Links you save during the week join the
-same digest.
+MyrmiAI is a weekly digest agent. It watches your YouTube subscriptions, sorts
+them into categories, and every Monday sends you one briefing of what they
+published — synthesised by category, not listed channel by channel. Links you
+save during the week join the same digest.
 
 [`digests/EXAMPLE.md`](digests/EXAMPLE.md) shows the output format.
 
@@ -41,7 +41,8 @@ flat in how much you watched, and the brief fits any model's context window.
 
 **Everything degrades rather than aborts.** A dead channel, a missing
 transcript, a refused summary, or broken SMTP each cost one piece of the digest.
-The only hard failure is a missing `ANTHROPIC_API_KEY`.
+The only hard failure is a missing API key for the configured provider:
+`SYNTHETIC_API_KEY` by default, `ANTHROPIC_API_KEY` if you switch to Claude.
 
 ## The LLM provider
 

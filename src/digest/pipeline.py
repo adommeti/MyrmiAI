@@ -3,7 +3,8 @@
 The policy throughout is *degrade, do not abort*. A dead channel, a missing
 transcript, a refused summary, or a broken SMTP config each cost one piece of
 the digest, never the digest itself. The only hard failure is a missing
-ANTHROPIC_API_KEY, because there is no digest without it.
+API key for the configured provider (SYNTHETIC_API_KEY by default), because
+there is no digest without it.
 """
 
 from __future__ import annotations
